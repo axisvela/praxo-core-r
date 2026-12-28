@@ -13,8 +13,8 @@ PRAXO-CORE（praxo-core、praxocore）是一个可嵌入、MIT 许可的 Agent �
 | 安装 | `install.packages("praxocore", repos = "https://axisvela.r-universe.dev")` |
 | 当前源码版本 | `0.27.0` |
 | 注册表发布 | 已发布 |
-| 发布状态 | published 0.26.2 on r-universe (source and all platform binaries published); source tag r/v0.27.0; CRAN not published |
-| 规范源码标签 | [`r/v0.27.0`](https://github.com/axisvela/praxo-core/tree/r/v0.27.0) |
+| 发布状态 | published 0.27.0 on r-universe (source and all platform binaries published); source tag r/v0.27.0; CRAN not published |
+| 规范源码标签 | `r/v0.27.0`（暂存，尚未创建） |
 | 层级 | Core |
 | 契约 | `SPEC_VERSION` `0.4.0` |
 | 文档 | [中文文档](https://axisvela.github.io/praxo-core/zh-CN/languages/r/) / [English](https://axisvela.github.io/praxo-core/languages/r/) |
