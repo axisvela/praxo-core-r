@@ -9,12 +9,12 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Package | `praxocore` |
 | Registry | [r-universe](https://axisvela.r-universe.dev/praxocore) |
 | Install | `install.packages("praxocore", repos = "https://axisvela.r-universe.dev")` |
-| Current version | `0.27.0` |
+| Current version | `0.28.0` |
 | Registry publication | published |
-| Publication status | published 0.27.0 on r-universe (source and all platform binaries published); source tag r/v0.27.0; CRAN not published |
-| Canonical source tag | [`r/v0.27.0`](https://github.com/axisvela/praxo-core/tree/r/v0.27.0) |
+| Publication status | published 0.27.0 on r-universe (source and all platform binaries published); source tag r/v0.28.0; CRAN not published |
+| Canonical source tag | `r/v0.28.0` (staged, not created) |
 | Tier | Core |
-| Contract | `SPEC_VERSION` `0.4.0` |
+| Contract | `SPEC_VERSION` `0.5.0` |
 | Documentation | https://axisvela.github.io/praxo-core/languages/r/ |
 | License | MIT |
 
