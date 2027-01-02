@@ -13,7 +13,7 @@ PRAXO-CORE（praxo-core、praxocore）是一个可嵌入、MIT 许可的 Agent �
 | 安装 | `install.packages("praxocore", repos = "https://axisvela.r-universe.dev")` |
 | 当前源码版本 | `0.28.1` |
 | 注册表发布 | 已发布 |
-| 发布状态 | published 0.28.0 on r-universe (source tarball; platform rebuild pending); source tag r/v0.28.0; patch tag r/v0.28.1 source gate passed; CRAN not published |
+| 发布状态 | published 0.28.1 on r-universe; source PACKAGES and platform artifacts verified 2027-01-01; source/wasm checks OK and Linux/macOS/Windows checks WARNING; source tag r/v0.28.1 with GitHub Release; CRAN not published |
 | 规范源码标签 | [`r/v0.28.1`](https://github.com/axisvela/praxo-core/tree/r/v0.28.1) |
 | 层级 | Core |
 | 契约 | `SPEC_VERSION` `0.5.0` |
@@ -40,7 +40,7 @@ install.packages("praxocore", repos = "https://axisvela.r-universe.dev")
 | MCP client | native (transport seam) | `mcp_client`; base R needs caller-supplied transport for stdio |
 | Harmovela sink | native | `harmovela_sink` |
 | OpenTelemetry sink | native (transport seam) | `otel_sink` and `otel_metrics_record_failure`; caller supplies OTLP/HTTP transport |
-| Subagent delegation | native (synchronous seam) | `subagent_run`; no asynchronous manager |
+| Subagent delegation | native (governed) | `governed_delegation` and `delegation04_submit` (DELEG4-01..06; synchronous queue admission) |
 | Retriever | native | `document`, `func_retriever`, `retriever_retrieve` |
 
 ## 示例与教程
